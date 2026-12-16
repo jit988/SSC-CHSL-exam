@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SSC PREP DESK – Tier-I Mock Test Portal</title>
+<meta name="claude:search" content="SSC PREP DESK is an SSC CGL Tier-I exam practice portal. Take a 100-question, 60-minute mock test with automatic answer saving and next-question navigation, section timers, negative marking, results analysis, answer review and a study plan with checklist. Navy and white examination dashboard design.">
+<style>
+:root{--bg:#f1f5f9;--card:#fff;--tx:#0f172a;--mut:#64748b;--bd:#e2e8f0;--nav:#0b2447;--ac:#2563eb;--gr:#16a34a;--pu:#7c3aed;--cell:#cbd5e1;--rd:#dc2626;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1220;--card:#131c2e;--tx:#e5eaf3;--mut:#94a3b8;--bd:#243049;--cell:#334155}}
+:root[data-theme=dark]{--bg:#0b1220;--card:#131c2e;--tx:#e5eaf3;--mut:#94a3b8;--bd:#243049;--cell:#334155}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--nav);z-index:20}
+header{background:var(--nav);color:#fff;position:sticky;top:env(safe-area-inset-top,0px);z-index:21;box-shadow:0 2px 8px #0003}
+.hd{max-width:1100px;margin:auto;padding:10px 14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font-weight:800;letter-spacing:.5px;font-size:18px}.logo span{color:#7fb0ff}
+nav{display:flex;gap:4px;overflow-x:auto;flex:1}
+nav button{background:none;border:0;color:#c7d6f2;padding:8px 12px;border-radius:999px;font:600 14px inherit;font-family:inherit;cursor:pointer;white-space:nowrap;transition:.2s}
+nav button.on{background:#fff;color:var(--nav)}
+main{max-width:1100px;margin:auto;padding:16px 14px 40px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;margin-bottom:14px;box-shadow:0 1px 3px #0001}
+h1,h2,h3{margin:0 0 10px;color:var(--tx)}h2{font-size:20px}h3{font-size:16px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.stat{text-align:center}.stat b{display:block;font-size:28px;color:var(--ac)}.stat span{color:var(--mut);font-size:13px}
+.btn{background:var(--ac);color:#fff;border:0;border-radius:10px;padding:10px 16px;font:600 14px inherit;font-family:inherit;cursor:pointer;transition:.2s}
+.btn:hover{filter:brightness(1.1)}.btn.s{background:var(--bg);color:var(--tx);border:1px solid var(--bd)}.btn.pu{background:var(--pu)}.btn.rd{background:var(--rd)}.btn.big{padding:14px 26px;font-size:16px}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+table{width:100%;border-collapse:collapse}th,td{padding:9px 10px;text-align:left;border-bottom:1px solid var(--bd)}th{background:var(--nav);color:#fff}tr.t td{font-weight:700}
+.wrap{overflow-x:auto}
+.bar{height:10px;background:var(--bd);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ac);transition:width .4s}
+.exam{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:850px){.exam{grid-template-columns:1fr 290px}}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.tm{font:700 22px ui-monospace,Menlo,monospace;background:var(--nav);color:#fff;padding:6px 14px;border-radius:10px}.tm.warn{background:var(--rd);animation:p 1s infinite}
+@keyframes p{50%{opacity:.6}}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}.tabs span{font-size:12px;padding:4px 10px;border-radius:99px;background:var(--bd);color:var(--mut)}.tabs span.on{background:var(--ac);color:#fff}
+.qt{font-size:17px;font-weight:600;margin:6px 0 14px}.tag{font-size:12px;color:var(--mut)}
+.opt{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:var(--card);color:var(--tx);border:2px solid var(--bd);border-radius:12px;padding:12px;margin-bottom:10px;font:inherit;cursor:pointer;transition:.2s}
+.opt b{min-width:28px;height:28px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font-size:13px}
+.opt:hover{border-color:var(--ac)}.opt.sel{border-color:var(--gr);background:#16a34a22}.opt.sel b{background:var(--gr);color:#fff}
+.ctl{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.pal{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.pal button{aspect-ratio:1;border:0;border-radius:10px;background:var(--cell);color:var(--tx);font:700 14px inherit;cursor:pointer}
+.pal .g{background:var(--gr);color:#fff}.pal .p{background:var(--pu);color:#fff}.pal .c{background:var(--ac);color:#fff;outline:3px solid #2563eb55}
+.lg{display:flex;flex-wrap:wrap;gap:10px;font-size:12px;color:var(--mut);margin-top:12px}.lg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+.rv{border-left:5px solid var(--cell);padding:10px 12px;margin:10px 0;background:var(--bg);border-radius:8px}.rv.ok{border-color:var(--gr)}.rv.no{border-color:var(--rd)}
+.ex{font-size:13px;color:var(--mut);margin-top:4px}
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%) translateY(30px);background:var(--nav);color:#fff;padding:10px 18px;border-radius:99px;opacity:0;transition:.3s;z-index:60;pointer-events:none;max-width:90%;text-align:center}
+#toast.on{opacity:1;transform:translateX(-50%)}
+#m{position:fixed;inset:0;background:#0008;display:none;place-items:center;z-index:70;padding:16px}#m.on{display:grid}
+#m div{background:var(--card);padding:22px;border-radius:16px;max-width:380px;width:100%}
+ul{padding-left:20px;margin:6px 0}li{margin:3px 0}
+label.ck{display:flex;gap:8px;align-items:center;padding:4px 0}
+.two{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+</style>
+</head>
+<body>
+<header><div class="hd"><div class="logo">SSC <span>PREP DESK</span></div><nav id="nav"></nav></div></header>
+<main id="v"></main>
+<div id="toast"></div><div id="m"></div>
+<script>
+// ---------- QUESTION BANK: [topic, question, "a|b|c|d", correctIndex, explanation] ----------
+const P="Passage: Regular reading sharpens the mind, widens vocabulary and improves concentration. Unlike passive screen time, it demands active thought. ";
+const D=[[
+["Synonyms","Synonym of ABUNDANT","Scarce|Plentiful|Rare|Limited",1,"Abundant means plentiful."],
+["Antonyms","Antonym of BENEVOLENT","Kind|Cruel|Generous|Gentle",1,"Benevolent = kind; its opposite is malevolent/cruel."],
+["Synonyms","Synonym of CANDID","Frank|Secretive|Rude|Shy",0,"Candid means open and honest, i.e. frank."],
+["Antonyms","Antonym of EXPAND","Extend|Grow|Contract|Spread",2,"Expand ↔ contract."],
+["Grammar","She ___ to school every day.","go|goes|going|gone",1,"Singular subject in simple present takes ‘goes’."],
+["Grammar","Neither of the boys ___ present.","were|are|was|have been",2,"‘Neither of’ takes a singular verb."],
+["Error Detection","Find the part with an error: He do not / know the answer / to this question.","He do not|know the answer|to this question|No error",0,"Should be ‘He does not’."],
+["Error Detection","Find the part with an error: The news / are good / and everyone is happy.","The news|are good|and everyone is happy|No error",1,"‘News’ is singular: ‘is good’."],
+["Fill in the Blanks","He is senior ___ me.","to|than|from|with",0,"Senior/junior take ‘to’."],
+["Fill in the Blanks","I have been waiting ___ morning.","since|for|from|by",0,"‘Since’ marks a point in time."],
+["Sentence Improvement","Improve: She is more smarter than her sister.","No improvement|smarter|most smarter|more smart",1,"Avoid the double comparative."],
+["Sentence Improvement","Improve: He suggested me to go.","No improvement|that I go|me going|to me go",1,"‘Suggest’ takes a that-clause: He suggested that I go."],
+["Active & Passive","Passive voice: The cat chased the mouse.","The mouse is chased by the cat.|The mouse was chased by the cat.|The mouse has been chased by the cat.|The mouse chased by the cat.",1,"Simple past → was + V3."],
+["Active & Passive","Passive voice: They are building a bridge.","A bridge is being built by them.|A bridge was being built by them.|A bridge has been built by them.|A bridge is built by them.",0,"Present continuous → is/are being + V3."],
+["Direct & Indirect","Indirect speech: He said, “I am happy.”","He said that he was happy.|He said that I was happy.|He said that he is happy.|He said he were happy.",0,"Present shifts to past; I → he."],
+["Direct & Indirect","Indirect speech: She said to me, “Where do you live?”","She asked me where I lived.|She asked me where do I live.|She told me where I lived.|She asked where did I live.",0,"Question becomes statement order, with ‘asked’."],
+["Idioms","‘A piece of cake’ means","Very easy|Very tasty|A small portion|Very costly",0,"It describes something very easy."],
+["Idioms","‘To bite the bullet’ means","To face a painful situation bravely|To eat quickly|To fire a gun|To argue",0,"Endure something unpleasant with courage."],
+["Idioms","‘Once in a blue moon’ means","Rarely|Often|Daily|Never",0,"Very rarely."],
+["One-word Substitution","One who knows everything","Omniscient|Omnipotent|Omnipresent|Optimist",0,"Omniscient = all-knowing."],
+["One-word Substitution","Study of birds","Ornithology|Etymology|Entomology|Ecology",0,"Ornithology is the study of birds."],
+["One-word Substitution","Fear of enclosed spaces","Claustrophobia|Acrophobia|Hydrophobia|Xenophobia",0,"Claustrophobia."],
+["Reading Comprehension",P+"What does reading demand?","Active thought|Passive viewing|Less effort|Noise",0,"The passage says it demands active thought."],
+["Reading Comprehension",P+"According to the passage, reading improves","Vocabulary and concentration|Only speed|Screen time|Nothing",0,"Stated directly in the first sentence."],
+["Reading Comprehension",P+"‘Sharpens’ is closest in meaning to","Improves|Blunts|Hides|Breaks",0,"Sharpens the mind = improves it."]
+],[
+["Number Series","2, 6, 12, 20, ?","28|30|32|36",1,"Differences 4, 6, 8, 10 → 20+10 = 30."],
+["Number Series","3, 6, 12, 24, ?","36|42|48|54",2,"Each term doubles."],
+["Number Series","1, 4, 9, 16, ?","20|25|24|36",1,"Perfect squares: 5² = 25."],
+["Alphabet Series","A, C, E, G, ?","H|I|J|K",1,"Skip one letter each time."],
+["Alphabet Series","Z, X, V, T, ?","S|R|Q|P",1,"Going back two letters each time."],
+["Coding-Decoding","If CAT is coded DBU, then DOG is","EPH|EOH|DPH|FPI",0,"Each letter +1."],
+["Coding-Decoding","If A=1, B=2, C=3 …, the value of BAD is","6|7|8|9",1,"2 + 1 + 4 = 7."],
+["Coding-Decoding","If MANGO = NBOHP, then APPLE =","BQQMF|BQQLF|AQQMF|BPQMF",0,"Each letter +1."],
+["Blood Relations","Pointing to a man, Riya says, “He is the son of my mother’s only brother.” He is her","Cousin|Brother|Uncle|Nephew",0,"Mother’s brother’s son is a maternal cousin."],
+["Blood Relations","A is B’s sister and B is C’s mother. A is C’s","Mother|Aunt|Sister|Grandmother",1,"Mother’s sister = maternal aunt."],
+["Blood Relations","A’s mother is B’s sister. B is A’s","Maternal uncle|Maternal aunt|Paternal aunt|Cousin",1,"Mother’s sister is the maternal aunt."],
+["Direction Test","A man walks 5 km north, 5 km east, then 5 km south. Where is he from the start?","5 km East|5 km West|10 km East|At the start",0,"North and south cancel; 5 km east remains."],
+["Direction Test","Facing East, you turn right and then right again. You now face","North|South|West|East",2,"East → South → West."],
+["Direction Test","In the morning Ravi’s shadow falls to his right. He is facing","North|South|East|West",1,"Morning shadow falls west; west on his right means he faces south."],
+["Analogy","Doctor : Hospital :: Teacher : ?","School|Student|Book|Class",0,"Workplace relation."],
+["Analogy","Pen : Write :: Knife : ?","Cut|Sharp|Kitchen|Steel",0,"Tool : function."],
+["Classification","Choose the odd one: Triangle, Square, Circle, Cube","Triangle|Square|Circle|Cube",3,"Cube is 3-D; others are 2-D."],
+["Odd One Out","Choose the odd one","Apple|Mango|Potato|Banana",2,"Potato is a vegetable; others are fruits."],
+["Odd One Out","Choose the odd one: 2, 3, 5, 9","2|3|5|9",3,"9 is not prime."],
+["Odd One Out","Choose the odd one","Monday|Friday|June|Sunday",2,"June is a month; others are days."],
+["Venn Diagrams","Which diagram best represents Mammals, Dogs, Cats?","Two separate small circles inside a big circle|Three separate circles|Three overlapping equal circles|Two circles inside each other",0,"Dogs and cats are separate groups within mammals."],
+["Venn Diagrams","Which diagram best represents Earth, Sun, Moon?","Three separate circles|One circle inside another|Three concentric circles|Two overlapping circles",0,"They are three unrelated sets."],
+["Logical Reasoning","All roses are flowers. Some flowers fade. Conclusion: Some roses fade.","Definitely true|Not necessarily true|Definitely false|Meaningless",1,"The fading flowers may not include roses."],
+["Logical Reasoning","If all A are B and all B are C, then","All A are C|No A is C|Some C are not B|All C are A",0,"Syllogism: A ⊂ B ⊂ C."],
+["Logical Reasoning","All pens are books. No book is a table. Conclusion: No pen is a table.","Follows|Does not follow|Cannot say|Partly follows",0,"Pens ⊂ books, and books never overlap tables."]
+],[
+["Percentage","20% of 250 is","40|50|60|25",1,"250 × 0.2 = 50."],
+["Percentage","45 is what percent of 60?","65%|70%|75%|80%",2,"45/60 × 100 = 75."],
+["Percentage","A number increased by 20% becomes 60. The number is","48|50|52|45",1,"x × 1.2 = 60 → x = 50."],
+["Profit & Loss","CP = ₹400, SP = ₹500. Profit % is","20%|25%|30%|15%",1,"100/400 × 100 = 25%."],
+["Profit & Loss","An item sold for ₹450 at 10% loss. Its cost price is","₹495|₹500|₹550|₹405",1,"CP = 450/0.9 = 500."],
+["Profit & Loss","Marked price ₹800, discount 15%. Selling price is","₹680|₹700|₹660|₹720",0,"800 × 0.85 = 680."],
+["Simple Interest","SI on ₹2000 at 5% p.a. for 3 years","₹250|₹300|₹350|₹400",1,"2000×5×3/100 = 300."],
+["Simple Interest","A sum doubles in 10 years at simple interest. Rate is","5%|8%|10%|12%",2,"SI = P in 10 yrs → R = 100/10 = 10%."],
+["Ratio & Proportion","Divide ₹120 in the ratio 2:3. The larger share is","₹48|₹60|₹72|₹80",2,"3/5 × 120 = 72."],
+["Ratio & Proportion","If a:b = 3:4 and b:c = 2:3, then a:c =","1:2|2:3|3:4|1:3",0,"a:b:c = 3:4:6 → 3:6 = 1:2."],
+["Average","The average of 5 numbers is 20. Their sum is","80|90|100|120",2,"20 × 5 = 100."],
+["Average","Average of the first 10 natural numbers","5|5.5|6|6.5",1,"Sum 55 ÷ 10."],
+["Time & Work","A can do a job in 10 days, B in 15 days. Together they take","5 days|6 days|8 days|12 days",1,"1/10 + 1/15 = 1/6."],
+["Time & Work","A does a job in 12 days. Fraction done in 3 days","1/3|1/4|1/6|1/2",1,"3/12 = 1/4."],
+["Time & Work","6 men finish a job in 12 days. 9 men will take","6 days|8 days|9 days|10 days",1,"6×12 = 72 man-days; 72/9 = 8."],
+["Speed, Distance & Time","Distance covered at 60 km/h in 2.5 hours","120 km|150 km|180 km|100 km",1,"60 × 2.5 = 150."],
+["Speed, Distance & Time","72 km/h in m/s is","15|18|20|25",2,"72 × 5/18 = 20."],
+["Speed, Distance & Time","A 120 m train crosses a pole in 12 s. Speed is","8 m/s|10 m/s|12 m/s|15 m/s",1,"120/12 = 10 m/s."],
+["Number System","HCF of 12 and 18","3|6|9|12",1,"Common factors up to 6."],
+["Number System","LCM of 4 and 6","12|24|10|18",0,"Smallest common multiple is 12."],
+["Simplification","15 + 6 × 2 =","42|27|36|30",1,"BODMAS: 15 + 12 = 27."],
+["Simplification","25% of 80 + 10 =","20|25|30|35",2,"20 + 10 = 30."],
+["Mensuration","Area of a rectangle 12 cm × 8 cm","90|96|100|20",1,"12 × 8 = 96 cm²."],
+["Mensuration","Circumference of a circle with radius 7 cm (π = 22/7)","22 cm|44 cm|88 cm|154 cm",1,"2πr = 44."],
+["Mensuration","Volume of a cube of side 5 cm","25|75|125|150",2,"5³ = 125 cm³."]
+],[
+["Indian History","The Battle of Plassey was fought in","1757|1764|1857|1526",0,"Plassey: 1757, Clive vs Siraj-ud-Daulah."],
+["Indian History","The Maurya Empire was founded by","Ashoka|Chandragupta Maurya|Bindusara|Harsha",1,"Chandragupta Maurya, with Chanakya’s help."],
+["Indian History","The Quit India Movement began in","1930|1942|1920|1947",1,"August 1942."],
+["Indian Geography","The longest river flowing within India is","Ganga|Yamuna|Godavari|Brahmaputra",0,"The Ganga."],
+["Indian Geography","The highest peak in India is","Nanda Devi|Kangchenjunga|K2|Mt Everest",1,"Kangchenjunga (8,586 m)."],
+["Indian Geography","The largest Indian state by area","Madhya Pradesh|Maharashtra|Rajasthan|Uttar Pradesh",2,"Rajasthan."],
+["Indian Constitution","Chairman of the Drafting Committee","Dr B.R. Ambedkar|Nehru|Rajendra Prasad|Patel",0,"Dr B.R. Ambedkar."],
+["Indian Constitution","Fundamental Duties are in Part","III|IV|IV-A|V",2,"Part IV-A, Article 51A."],
+["Indian Constitution","The Constitution came into effect on","15 Aug 1947|26 Nov 1949|26 Jan 1950|2 Oct 1950",2,"26 January 1950."],
+["General Science","Chemical symbol of gold","Ag|Au|Gd|Go",1,"Au, from Latin aurum."],
+["General Science","Vitamin synthesised by sunlight","A|B12|C|D",3,"Vitamin D."],
+["General Science","SI unit of force","Joule|Newton|Watt|Pascal",1,"Newton."],
+["Indian Economy","The RBI was established in","1935|1947|1950|1969",0,"1 April 1935."],
+["Indian Economy","GST was implemented in India in","2014|2016|2017|2019",2,"1 July 2017."],
+["Sports","Neeraj Chopra won Olympic gold (Tokyo 2020) in","Javelin throw|Shot put|Discus|Hockey",0,"Javelin throw."],
+["Sports","Wimbledon is associated with","Tennis|Cricket|Golf|Football",0,"A Grand Slam tennis tournament."],
+["Awards","The Arjuna Award is given for","Literature|Sports|Science|Cinema",1,"Outstanding achievement in sports."],
+["Awards","The Jnanpith Award is given for","Literature|Sports|Medicine|Journalism",0,"Literature."],
+["Important Days","National Science Day is observed on","28 February|5 June|14 November|2 October",0,"28 Feb (Raman Effect)."],
+["Important Days","World Environment Day is observed on","22 April|5 June|11 July|1 December",1,"5 June."],
+["Current Affairs","The 2023 G20 Summit was hosted by","Indonesia|India|Brazil|Japan",1,"New Delhi, September 2023."],
+["Current Affairs","Chandrayaan-3 landed near the Moon’s","South pole|North pole|Equator|Far-side centre",0,"August 2023, near the lunar south pole."],
+["Assam & NE GK","The capital of Assam","Guwahati|Dispur|Jorhat|Silchar",1,"Dispur."],
+["Assam & NE GK","The largest river island in India, in Assam","Majuli|Umananda|Sriharikota|Divar",0,"Majuli, on the Brahmaputra."],
+["Assam & NE GK","Kaziranga National Park is famous for","One-horned rhinoceros|Tigers only|Snow leopard|Lions",0,"Great one-horned rhinoceros."]
+]];
+const SEC=["English Language","General Intelligence","Quantitative Aptitude","General Awareness"];
+const Q=D.map((a,s)=>a.map(x=>({t:x[0],q:x[1],o:x[2].split("|"),a:x[3],e:x[4]})));
+const TOP=Q.map(a=>[...new Set(a.map(x=>x.t))]);
+const NT=TOP.flat().length;
+
+// ---------- STATE ----------
+const K="sscprep.v1",C="sscprep.chk",SEC_MS=900000;
+const fresh=()=>({st:0,sec:0,i:0,dl:0,ans:{},mark:{},w:{},res:null});
+let S,CK,V="dash",lock=false;
+try{S=JSON.parse(localStorage.getItem(K))||fresh()}catch(e){S=fresh()}
+try{CK=JSON.parse(localStorage.getItem(C))||{}}catch(e){CK={}}
+const sv=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+const svc=()=>{try{localStorage.setItem(C,JSON.stringify(CK))}catch(e){}};
+const $=s=>document.querySelector(s);
+const gid=()=>S.sec*25+S.i;
+const fmt=ms=>{const s=Math.max(0,Math.ceil(ms/1000));return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")};
+let tt;function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>e.classList.remove("on"),2200)}
+function modal(msg,ok,label){const m=$("#m");m.innerHTML=`<div><p style="margin-top:0">${msg}</p><div class="ctl" style="justify-content:flex-end"><button class="btn s" onclick="closeM()">Cancel</button><button class="btn" id="mok">${label||"Yes, continue"}</button></div></div>`;m.classList.add("on");$("#mok").onclick=()=>{closeM();ok()}}
+function closeM(){$("#m").classList.remove("on")}
+
+// ---------- EXAM LOGIC ----------
+function startTest(){S=fresh();S.st=1;S.dl=Date.now()+SEC_MS;sv();V="test";render()}
+function pick(k){
+  const g=gid();if(lock||S.st!==1)return;
+  if(S.ans[g]!=null){toast("Answer saved. Use Clear Response to change it.");return}
+  S.ans[g]=k;sv();lock=true;render();
+  setTimeout(()=>{lock=false;if(S.st===1&&gid()===g)adv()},400);
+}
+function adv(){
+  if(S.i<24){S.i++;sv();render()}
+  else if(S.sec<3)nextSec();
+  else{render();endModal()}
+}
+function endModal(){modal("You have reached the end of the test. Submit now?",submit,"Submit Test")}
+function nextSec(){S.sec++;S.i=0;S.dl=Date.now()+SEC_MS;sv();toast("Section "+(S.sec+1)+": "+SEC[S.sec]+" has started");render()}
+function nxt(){
+  if(lock)return;
+  if(S.i<24){S.i++;sv();render()}
+  else if(S.sec<3)modal("Move to the next section? You will not be able to return to this one.",nextSec);
+  else endModal();
+}
+function prv(){if(lock||S.i===0)return;S.i--;sv();render()}
+function jump(n){if(lock)return;S.i=n;sv();render()}
+function clr(){if(lock)return;delete S.ans[gid()];sv();render()}
+function mk(){if(lock)return;const g=gid();S.mark[g]=!S.mark[g];sv();render()}
+function askSubmit(){const un=100-Object.keys(S.ans).length;modal(`Submit the test now? ${un} question(s) are unattempted.`,submit,"Submit Test")}
+function submit(){
+  let c=0,w=0,u=0;const sub=[];
+  Q.forEach((qs,s)=>{let sc=0,sw=0,su=0;qs.forEach((q,i)=>{const a=S.ans[s*25+i];if(a==null)su++;else if(a===q.a)sc++;else sw++});sub.push({c:sc,w:sw,u:su,m:sc*2-sw*.5});c+=sc;w+=sw;u+=su});
+  S.res={c,w,u,m:c*2-w*.5,acc:c+w?c/(c+w)*100:0,sub};S.st=2;sv();V="res";render();
+}
+setInterval(()=>{
+  if(S.st!==1)return;
+  const r=S.dl-Date.now();
+  if(r<=0){S.sec<3?nextSec():(toast("Time is up – test submitted"),submit());return}
+  const t=$("#t");if(t){t.textContent=fmt(r);t.className="tm"+(r<=120000?" warn":"")}
+  if(r<=120000&&!S.w[S.sec]){S.w[S.sec]=1;sv();toast("⚠ Only 2 minutes left in this section")}
+},500);
+
+// ---------- VIEWS ----------
+const TABS=[["dash","Dashboard"],["pat","Exam Pattern"],["plan","Study Plan"],["test","Mock Test"],["res","Results"]];
+function go(v){V=v;render();scrollTo(0,0)}
+function render(){
+  $("#nav").innerHTML=TABS.map(t=>`<button class="${V===t[0]?"on":""}" onclick="go('${t[0]}')">${t[1]}</button>`).join("");
+  $("#v").innerHTML={dash,pat,plan,test,res}[V]();
+  const t=$("#t");if(t&&S.st===1)t.textContent=fmt(S.dl-Date.now());
+}
+const pctChk=()=>Math.round(Object.values(CK).filter(Boolean).length/NT*100);
+function dash(){
+  const p=pctChk(),r=S.res;
+  return `<div class="card" style="background:var(--nav);color:#fff"><h1 style="color:#fff;margin-bottom:4px">Welcome to SSC PREP DESK</h1><p style="margin:0 0 14px;color:#c7d6f2">Practise the SSC CGL Tier-I computer-based exam in a real exam-style portal.</p><button class="btn big" onclick="go('test')">${S.st===1?"Resume Mock Test":"Start Mock Test"}</button></div>
+  <div class="grid"><div class="card stat"><b>100</b><span>Total Questions</span></div><div class="card stat"><b>200</b><span>Total Marks</span></div><div class="card stat"><b>60 min</b><span>Duration</span></div><div class="card stat"><b>4</b><span>Sections</span></div></div>
+  <div class="two"><div class="card"><h3>Preparation Progress</h3><p class="tag">Syllabus checklist: ${p}% complete</p><div class="bar"><i style="width:${p}%"></i></div><p><button class="btn s" onclick="go('plan')">Open Study Plan</button></p></div>
+  <div class="card"><h3>Last Mock Result</h3>${r?`<p style="font-size:26px;margin:4px 0"><b>${r.m}</b> / 200</p><p class="tag">Accuracy ${r.acc.toFixed(1)}%</p><button class="btn s" onclick="go('res')">View Analysis</button>`:`<p class="tag">No test submitted yet.</p>`}</div></div>
+  <div class="card"><h3>Sections</h3>${SEC.map((s,i)=>`<p style="margin:6px 0"><b>${i+1}. ${s}</b> <span class="tag">– 25 questions · 50 marks · 15 min</span></p>`).join("")}</div>`;
+}
+function pat(){
+  return `<div class="card"><h2>Examination Pattern</h2><div class="wrap"><table><tr><th>Subject</th><th>Questions</th><th>Marks</th><th>Time</th></tr>${SEC.map(s=>`<tr><td>${s}</td><td>25</td><td>50</td><td>15 min</td></tr>`).join("")}<tr class="t"><td>Total</td><td>100</td><td>200</td><td>60 min</td></tr></table></div></div>
+  <div class="card"><h3>Marking Scheme</h3><ul><li>Correct answer: <b style="color:var(--gr)">+2</b></li><li>Incorrect answer: <b style="color:var(--rd)">−0.50</b></li><li>Unattempted: <b>0</b></li></ul><p class="tag">Score = (Correct × 2) − (Incorrect × 0.50)</p></div>
+  <div class="card"><h3>Test Rules in this Portal</h3><ul><li>Choosing an option saves it and moves to the next question automatically.</li><li>A saved answer is locked; press <b>Clear Response</b> to change it.</li><li>Each section has its own 15-minute timer. When it ends, the next section starts and earlier sections close.</li><li>You can submit early at any time. The final section’s timer ends the test automatically.</li></ul></div>`;
+}
+function test(){
+  if(S.st===0)return `<div class="card" style="text-align:center"><h2>Mock Test</h2><p>100 questions · 4 sections · 15 minutes each. The first section’s timer starts as soon as you begin.</p><button class="btn big" onclick="startTest()">Start Test</button></div>`;
+  if(S.st===2)return `<div class="card" style="text-align:center"><h2>Test Submitted</h2><p>Your score: <b>${S.res.m} / 200</b></p><button class="btn" onclick="go('res')">View Results</button> <button class="btn s" onclick="modal('Start a new test? This clears your last attempt.',startTest)">Retake Test</button></div>`;
+  const g=gid(),q=Q[S.sec][S.i],a=S.ans[g],mk=S.mark[g];
+  const pal=Array.from({length:25},(_,n)=>{const id=S.sec*25+n;const c=n===S.i?"c":S.mark[id]?"p":S.ans[id]!=null?"g":"";return `<button class="${c}" onclick="jump(${n})">${n+1}</button>`}).join("");
+  return `<div class="exam"><div><div class="card"><div class="top"><div class="tabs">${SEC.map((s,i)=>`<span class="${i===S.sec?"on":""}">${s.split(" ")[0]}${i<S.sec?" ✓":""}</span>`).join("")}</div><div><span class="tm" id="t">--:--</span></div></div>
+  <div class="tag">${SEC[S.sec]} · ${q.t} · Question ${S.i+1} of 25 · Overall ${g+1}/100</div>
+  <div class="qt">${q.q}</div>
+  ${q.o.map((o,k)=>`<button class="opt${a===k?" sel":""}" onclick="pick(${k})"><b>${"ABCD"[k]}</b><span>${o}</span></button>`).join("")}
+  <div class="ctl"><button class="btn s" onclick="prv()" ${S.i===0?"disabled":""}>← Previous</button><button class="btn s" onclick="clr()" ${a==null?"disabled":""}>Clear Response</button><button class="btn pu" onclick="mk()">${mk?"Unmark Review":"Mark for Review"}</button><button class="btn" onclick="nxt()">${S.i===24&&S.sec===3?"Finish":"Next →"}</button></div></div></div>
+  <div><div class="card"><h3>${SEC[S.sec]}</h3><div class="pal">${pal}</div>
+  <div class="lg"><span><i style="background:var(--gr)"></i>Answered</span><span><i style="background:var(--cell)"></i>Unanswered</span><span><i style="background:var(--pu)"></i>Review</span><span><i style="background:var(--ac)"></i>Current</span></div>
+  <p style="margin:14px 0 0"><button class="btn rd" style="width:100%" onclick="askSubmit()">Submit Test</button></p></div></div></div>`;
+}
+function res(){
+  if(S.st!==2)return `<div class="card" style="text-align:center"><h2>Results</h2><p>No submitted test yet. Complete a mock test to see your analysis.</p><button class="btn" onclick="go('test')">Go to Mock Test</button></div>`;
+  const r=S.res;
+  const rows=SEC.map((s,i)=>{const x=r.sub[i];return `<tr><td>${s}</td><td>${x.c}</td><td>${x.w}</td><td>${x.u}</td><td><b>${x.m}</b> / 50</td></tr>`}).join("");
+  let rv="";
+  Q.forEach((qs,s)=>{rv+=`<h3 style="margin-top:18px">${SEC[s]}</h3>`;qs.forEach((q,i)=>{const a=S.ans[s*25+i];const cls=a==null?"":a===q.a?"ok":"no";
+    rv+=`<div class="rv ${cls}"><b>Q${s*25+i+1}.</b> ${q.q}<div class="tag">Your answer: ${a==null?"Not attempted (0)":q.o[a]+(a===q.a?" ✓ (+2)":" ✗ (−0.5)")}</div><div class="tag">Correct answer: <b>${q.o[q.a]}</b></div><div class="ex">💡 ${q.e}</div></div>`})});
+  return `<div class="card"><h2>Your Score</h2><p style="font-size:34px;margin:0"><b style="color:var(--ac)">${r.m}</b> / 200</p><p class="tag">Score = (${r.c} × 2) − (${r.w} × 0.50)</p>
+  <div class="grid"><div class="stat"><b style="color:var(--gr)">${r.c}</b><span>Correct</span></div><div class="stat"><b style="color:var(--rd)">${r.w}</b><span>Incorrect</span></div><div class="stat"><b style="color:var(--mut)">${r.u}</b><span>Unattempted</span></div><div class="stat"><b>${r.acc.toFixed(1)}%</b><span>Accuracy</span></div></div></div>
+  <div class="card"><h3>Subject-wise Score</h3><div class="wrap"><table><tr><th>Subject</th><th>Correct</th><th>Wrong</th><th>Skipped</th><th>Marks</th></tr>${rows}</table></div></div>
+  <div class="card"><h2>Detailed Answer Review</h2>${rv}<button class="btn" onclick="modal('Start a new test? This clears your last attempt.',startTest)">Retake Test</button></div>`;
+}
+
+// ---------- STUDY PLAN ----------
+const TT=[["6:00 – 7:30 AM","Quantitative Aptitude: one topic + 20 practice questions"],["7:30 – 8:30 AM","Break, breakfast and newspaper headlines"],["5:00 – 6:30 PM","General Intelligence: series, coding, blood relations"],["6:30 – 7:30 PM","English: grammar rule + vocabulary (10 words)"],["8:00 – 9:00 PM","General Awareness + Assam GK revision"],["9:00 – 10:00 PM","Sectional mock test or error-log review"]];
+const FM=["Percentage: x% of y = xy/100","Profit% = (Profit/CP) × 100; SP = CP × (100 ± P%)/100","SI = P×R×T/100; Amount = P + SI","Average = Sum ÷ Number of items","Work = Rate × Time; Together = ab/(a+b)","Speed = Distance/Time; km/h → m/s: × 5/18","Rectangle area = l×b; Circle area = πr²; Cube volume = a³","(a+b)² = a² + 2ab + b²; a² − b² = (a+b)(a−b)"];
+const PL={"English grammar revision":["Subject–verb agreement; ‘neither/each/every’ take singular verbs","Tenses and ‘since’ vs ‘for’","Prepositions: senior/junior to, prefer to","Passive: is/are/was/were + V3; being for continuous","Reported speech: shift tense back, change pronouns"],"Reasoning practice":["Number series: check differences, squares, cubes, ×2","Coding: letter shifts (+1, −1) and position values","Directions: draw a rough map","Blood relations: draw a family tree","Syllogism: draw Venn circles"],"Mathematics shortcuts":["Successive discount: a + b − ab/100","Profit/loss: SP ÷ CP ratio","Time & work: use LCM as total work units","Ratio: convert to a common term before combining","Square numbers up to 30 and cubes up to 15"],"General Knowledge revision":["Indian History: key dates 1526, 1757, 1857, 1919, 1942, 1947","Geography: rivers, peaks, states and capitals","Constitution: Parts, Articles, Fundamental Rights and Duties","Science: vitamins, units, human body basics","Economy: RBI 1935, GST 2017, Five-Year Plans"],"Assam & Northeast GK":["Capital Dispur; Brahmaputra and Barak valleys","Majuli: world’s largest river island","Kaziranga and Manas national parks (UNESCO sites)","Bihu: Bohag, Kati and Magh","Eight NE states (Sikkim included); capitals revision"]};
+function plan(){
+  let n=0;
+  const chk=TOP.map((ts,s)=>`<div class="card"><h3>${SEC[s]}</h3>${ts.map(t=>{const id=s+"_"+t;return `<label class="ck"><input type="checkbox" ${CK[id]?"checked":""} onchange="CK['${id}']=this.checked;svc();render()"> ${t}</label>`}).join("")}</div>`).join("");
+  return `<div class="card"><h2>Study Plan</h2><div class="bar"><i style="width:${pctChk()}%"></i></div><p class="tag">Checklist progress: ${pctChk()}%</p></div>
+  <div class="card"><h3>Daily Study Timetable</h3><div class="wrap"><table><tr><th>Time</th><th>Activity</th></tr>${TT.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join("")}</table></div></div>
+  <div class="card"><h3>Important Formulas</h3><ul>${FM.map(f=>`<li>${f}</li>`).join("")}</ul></div>
+  <div class="two">${Object.entries(PL).map(([k,v])=>`<div class="card"><h3>${k}</h3><ul>${v.map(x=>`<li>${x}</li>`).join("")}</ul></div>`).join("")}</div>
+  <h2 style="margin-top:8px">Subject-wise Syllabus &amp; Progress Checklist</h2><div class="two">${chk}</div>`;
+}
+render();
+</script>
+</body>
+</html>
